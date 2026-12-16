@@ -17,8 +17,11 @@
 | `docs/tech/` | Технічні рішення, архітектура, ADR |
 | `qa/bugs/` | Баг-репорти |
 | `reviews/` | Рев'ю документів і коду |
+| `docs/process/` | Протокол роботи з агентами |
+| `docs/decisions/` | Рішення й проходження гейтів |
 
 ## Поточні документи
 
+- [Протокол роботи з агентами](docs/process/agent-protocol.md)
 - [Планування v0.2](docs/planning/solveXplore_planning_v0.2.md) (актуальне)
 - [Планування v0.1](docs/planning/solveXplore_planning_v0.1.md)
