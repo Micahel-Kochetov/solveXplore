@@ -1,6 +1,6 @@
 # Xplore API: що бере solveXplore
 
-Джерело: `xplore-api.json` (у репозиторій поки не закомічено, лежить локально в цій папці), OpenAPI 3.0.0, «Consolidated API» v1.4.5, сервер `https://api.xplore.it.com`. Отримано від Michael 16.12.2026 разом з посиланнями на Confluence: «Xplore API Integration» (SCOLLAB/444531307) і «Documentation Space» (SCOLLAB/427232662). Сторінки Confluence ще не прочитані (немає доступу з цієї машини), тож усе нижче спирається лише на OpenAPI-специфікацію.
+Джерело: [`xplore-api.json`](xplore-api.json), OpenAPI 3.0.0, «Consolidated API» v1.4.5, сервер `https://api.xplore.it.com`. Отримано від Michael 16.12.2026 разом з посиланнями на Confluence: «Xplore API Integration» (SCOLLAB/444531307) і «Documentation Space» (SCOLLAB/427232662). Сторінки Confluence ще не прочитані (немає доступу з цієї машини), тож усе нижче спирається лише на OpenAPI-специфікацію.
 
 **Рішення (Michael, 16.12.2026):** solveXplore це інтерфейс до Xplore API. Логіка Xperts виконується на Xplore Platform.
 
